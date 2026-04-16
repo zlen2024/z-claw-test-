@@ -1,26 +1,12 @@
-{"timestamp": "2026-04-16T19:54:29.370812Z", "event_type": "api_ingest", "details": {"message": "I want to create an invoice", "context": {}}}
-{"timestamp": "2026-04-16T19:54:29.371161Z", "event_type": "router_input", "details": {"input": "I want to create an invoice"}}
-{"timestamp": "2026-04-16T19:54:29.371382Z", "event_type": "router_output", "details": {"output": "{\"route\": \"einvois\"}"}}
-{"timestamp": "2026-04-16T19:54:29.371514Z", "event_type": "agent_input", "details": {"input": "I want to create an invoice", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:54:29.371634Z", "event_type": "agent_output", "details": {"output": "{\"buyer_name\": \"Test\", \"sha256_hash\": \"mock_hash\"}", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:54:29.371703Z", "event_type": "task_created", "details": {"task_id": "5388a1aa-d088-4d1e-a69c-f010469d2b4f", "route": "einvois", "status": "pending_approval"}}
-{"timestamp": "2026-04-16T19:54:29.380731Z", "event_type": "api_ingest", "details": {"message": "Calculate EPF for RM3000 salary", "context": {}}}
-{"timestamp": "2026-04-16T19:54:29.380880Z", "event_type": "router_input", "details": {"input": "Calculate EPF for RM3000 salary"}}
-{"timestamp": "2026-04-16T19:54:29.381088Z", "event_type": "router_output", "details": {"output": "{\"route\": \"hr\"}"}}
-{"timestamp": "2026-04-16T19:54:29.381225Z", "event_type": "agent_input", "details": {"input": "Calculate EPF for RM3000 salary", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:54:29.381356Z", "event_type": "agent_output", "details": {"output": "{\"base_salary\": 3000, \"net_salary\": 2664}", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:54:29.381431Z", "event_type": "task_created", "details": {"task_id": "be3224df-bc8f-4224-8cf9-5d784fe7dc31", "route": "hr", "status": "pending_approval"}}
-{"timestamp": "2026-04-16T19:54:29.387696Z", "event_type": "task_approved", "details": {"task_id": "dummy_id", "comments": null, "payload": {}}}
-{"timestamp": "2026-04-16T19:55:38.120039+00:00Z", "event_type": "api_ingest", "details": {"message": "I want to create an invoice", "context": {}}}
-{"timestamp": "2026-04-16T19:55:38.120277+00:00Z", "event_type": "router_input", "details": {"input": "I want to create an invoice"}}
-{"timestamp": "2026-04-16T19:55:38.120488+00:00Z", "event_type": "router_output", "details": {"output": "{\"route\": \"einvois\"}"}}
-{"timestamp": "2026-04-16T19:55:38.120826+00:00Z", "event_type": "agent_input", "details": {"input": "I want to create an invoice", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:55:38.121030+00:00Z", "event_type": "agent_output", "details": {"output": "{\"buyer_name\": \"Test\", \"sha256_hash\": \"mock_hash\"}", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:55:38.121123+00:00Z", "event_type": "task_created", "details": {"task_id": "4db99da3-f2d3-4f32-8144-42261ced4644", "route": "einvois", "status": "pending_approval"}}
-{"timestamp": "2026-04-16T19:55:38.130797+00:00Z", "event_type": "api_ingest", "details": {"message": "Calculate EPF for RM3000 salary", "context": {}}}
-{"timestamp": "2026-04-16T19:55:38.130948+00:00Z", "event_type": "router_input", "details": {"input": "Calculate EPF for RM3000 salary"}}
-{"timestamp": "2026-04-16T19:55:38.131089+00:00Z", "event_type": "router_output", "details": {"output": "{\"route\": \"hr\"}"}}
-{"timestamp": "2026-04-16T19:55:38.131201+00:00Z", "event_type": "agent_input", "details": {"input": "Calculate EPF for RM3000 salary", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:55:38.131304+00:00Z", "event_type": "agent_output", "details": {"output": "{\"base_salary\": 3000, \"net_salary\": 2664}", "model": "glm-4-plus"}}
-{"timestamp": "2026-04-16T19:55:38.131371+00:00Z", "event_type": "task_created", "details": {"task_id": "b249a771-0948-4948-aa7d-71bc23f572b1", "route": "hr", "status": "pending_approval"}}
-{"timestamp": "2026-04-16T19:55:38.138858+00:00Z", "event_type": "task_approved", "details": {"task_id": "dummy_id", "comments": null, "payload": {}}}
+{"event_type": "react_loop_start", "payload": {"context": "Please draft contract"}}
+{"event_type": "context_assembly", "payload": {"assembled_context": "Base Persona + Standard SOPs + Please draft contract"}}
+{"event_type": "react_step", "payload": {"step": 0}}
+{"event_type": "tool_call", "payload": {"tool_name": "mock_tool", "params": {"key": "value"}}}
+{"event_type": "tool_execution", "payload": {"output": "Mock tool executed successfully."}}
+{"event_type": "react_loop_end", "payload": {"status": "success", "resolution": "Task completed autonomously"}}
+{"timestamp": "2026-04-16T21:00:43.740841+00:00Z", "event_type": "api_ingest", "details": {"message": "Please draft contract", "context": {"source": "whatsapp", "type": "hr"}}}
+{"timestamp": "2026-04-16T21:00:43.741215+00:00Z", "event_type": "router_input", "details": {"input": "Please draft contract"}}
+{"timestamp": "2026-04-16T21:00:44.782894+00:00Z", "event_type": "router_error", "details": {"error": "Error code: 401, with error text {\"error\":{\"code\":\"401\",\"message\":\"\u4ee4\u724c\u5df2\u8fc7\u671f\u6216\u9a8c\u8bc1\u4e0d\u6b63\u786e\"}}"}}
+{"timestamp": "2026-04-16T21:08:40.542835+00:00Z", "event_type": "api_ingest", "details": {"message": "Please draft contract", "context": {"source": "whatsapp", "type": "hr"}}}
+{"timestamp": "2026-04-16T21:08:40.543220+00:00Z", "event_type": "router_input", "details": {"input": "Please draft contract"}}
+{"timestamp": "2026-04-16T21:08:41.804689+00:00Z", "event_type": "router_error", "details": {"error": "Error code: 401, with error text {\"error\":{\"code\":\"401\",\"message\":\"\u4ee4\u724c\u5df2\u8fc7\u671f\u6216\u9a8c\u8bc1\u4e0d\u6b63\u786e\"}}"}}
